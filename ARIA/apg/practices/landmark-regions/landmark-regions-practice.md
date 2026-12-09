@@ -232,9 +232,8 @@ lang: en
             <h4>HTML Techniques</h4>
             <ul>
               <li>The HTML <code>header</code> element defines a <code>banner</code> landmark when its context is the <code>body</code> element.</li>
-
               <li>
-                The HTML <code>header</code> element is <em>not</em> considered a <code>banner</code> landmark when it is the following contexts:
+                Browsers do not create a <code>banner</code> landmark when an HTML <code>header</code> element is in the following contexts:
                 <ul>
                   <li><code>article</code></li>
                   <li><code>aside</code></li>
@@ -312,7 +311,7 @@ lang: en
               <li>The HTML <code>footer</code> element defines a <code>contentinfo</code> landmark when its context is the <code>body</code> element.</li>
 
               <li>
-                The HTML <code>footer</code> element is <em>not</em> considered a <code>contentinfo</code> landmark when it is in the following contexts:
+                Browsers do not create a <code>contentinfo</code> landmark when an HTML <code>footer</code> element is in the following contexts:
                 <ul>
                   <li><code>article</code></li>
                   <li><code>aside</code></li>
