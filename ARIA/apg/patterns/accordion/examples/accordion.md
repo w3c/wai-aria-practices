@@ -13,7 +13,7 @@ permalink: /ARIA/apg/patterns/accordion/examples/accordion/
 sidebar: true
 class: has-sidebar
 
-footer: "      <div class='example-page-footer'>        <p><a href='https://github.com/orgs/w3c/projects/127'>View issues related to this example</a></p>        <p>Page last updated: 20 January 2026</p>      </div>    "
+footer: "      <div class='example-page-footer'>        <p><a href='https://github.com/orgs/w3c/projects/127'>View issues related to this example</a></p>        <p>Page last updated: 16 December 2026</p>      </div>    "
 
 # Context here: https://github.com/w3c/wai-aria-practices/issues/31
 type_of_guidance: APG
@@ -204,6 +204,20 @@ lang: en
           </div>
         </div>
         <div role="separator" id="ex_end_sep" aria-labelledby="ex_end_sep ex_label" aria-label="End of"></div>
+      </section>
+
+      <section>
+        <h2>Accessibility Features</h2>
+        <ul>
+          <li>
+            If a user has enabled a device setting that reflects a preference for reduced motion via the
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion">prefers-reduced-motion CSS media feature</a>,
+            animation does not occur when opening or closing a panel.
+          </li>
+          <li>
+            To prevent content from being in the page tab sequence and screen reader reading order while the panel that contains the content is animating closed, the panel content is hidden before the space it occupies animates away.
+          </li>
+        </ul>
       </section>
 
       <section>
