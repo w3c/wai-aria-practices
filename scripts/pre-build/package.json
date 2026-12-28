@@ -4,7 +4,7 @@
     "fuzzysearch": "^1.0.3",
     "lodash": "^4.17.21",
     "node-dir": "^0.1.17",
-    "node-html-parser": "^4.1.2",
+    "node-html-parser": "^9.0.23",
     "prettier": "^2.3.2",
     "rimraf": "^3.0.2"
   }
